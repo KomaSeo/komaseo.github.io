@@ -65,11 +65,6 @@ We do use it every day, but it turned out to have more inconveniences than we ex
 For example, writing a paper may require opening GitHub to read someone's code, which the AI is highly likely to block.
 So we built an "AI court," where the user can argue why they need a blocked site and the AI rules on the appeal.
 
-We also want complex rules but simple choices in the moment. Real life is full of outliers, so we want our usage rules to cover many paths
-(what we call a high path complexity objective), such as "On Friday at 8 p.m., if next week's to-dos add up to more than 80 estimated hours, don't take the evening break."
-At the same time, we want each moment to involve as few decisions as possible (what we call a low choice complexity objective).
-We don't want to spend attention on entering accurate time estimates.
-
 ## Value-Based Feed Substitution
 
 <div class="pp-images">
